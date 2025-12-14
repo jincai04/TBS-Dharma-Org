@@ -1,0 +1,8 @@
+{
+  "name": "TBS Dharma Organizer",
+  "description": "A holistic Life Balance Dashboard and organizer based on four pillars: Healthy Living, Personal Growth, Spiritual Practice, and Career Growth.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
